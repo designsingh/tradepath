@@ -1,0 +1,23 @@
+trade,trade_code,region,low,median,high,unit,release,period,source,noc,checked
+Electrician,309A,Toronto region,21.94,35.91,54.87,CAD/hour,2026-11-18,2024–2025,https://www.jobbank.gc.ca/wagereport/location/geo9219,72200,2026-11-26
+Electrician,309A,Ontario,21.5,35,53,CAD/hour,2026-11-18,2024–2025,https://www.jobbank.gc.ca/wagereport/location/on?wbdisable=false,72200,2026-11-26
+Plumber,306A,Toronto region,28,38,62,CAD/hour,2026-11-18,2024–2025,https://www.jobbank.gc.ca/marketreport/wages-occupation/4747/22437,72300,2026-11-26
+Plumber,306A,Ontario,22,35,57,CAD/hour,2026-11-18,2024–2025,https://www.jobbank.gc.ca/marketreport/wages-occupation/4747/22437,72300,2026-11-26
+HVAC mechanic,313A,Toronto region,22,36.06,60,CAD/hour,2026-11-18,2024–2025,https://www.jobbank.gc.ca/wagereport/location/22437,72402,2026-11-26
+HVAC mechanic,313A,Ontario,22,35,59.17,CAD/hour,2026-11-18,2024–2025,https://www.jobbank.gc.ca/wagereport/location/on?wbdisable=false,72402,2026-11-26
+Carpenter,403A,Toronto region,24.5,37.35,50.8,CAD/hour,2026-11-18,2024–2025,https://www.jobbank.gc.ca/wagereport/location/22437,72310,2026-11-26
+Carpenter,403A,Ontario,22,32.5,48.5,CAD/hour,2026-11-18,2024–2025,https://www.jobbank.gc.ca/wagereport/location/on?wbdisable=false,72310,2026-11-26
+Welder,456A,Toronto region,19.46,28.28,44.26,CAD/hour,2026-11-18,2024–2025,https://www.jobbank.gc.ca/wagereport/location/geo9219,72106,2026-11-26
+Welder,456A,Ontario,20,28.78,45,CAD/hour,2026-11-18,2024–2025,https://www.jobbank.gc.ca/wagereport/location/on?wbdisable=false,72106,2026-11-26
+Excavator operator,636B,Toronto region,27.28,37.33,49.86,CAD/hour,2026-11-18,2024–2025,https://www.jobbank.gc.ca/marketreport/wages-occupation/15029/ON?wbdisable=true,73400,2026-11-26
+Excavator operator,636B,Ontario,25.5,33.75,50.8,CAD/hour,2026-11-18,2024–2025,https://www.jobbank.gc.ca/marketreport/wages-occupation/15029/geo8792,73400,2026-11-26
+Roofer,449A,Toronto region,24,35,49.65,CAD/hour,2026-11-18,2024–2025,https://www.jobbank.gc.ca/wagereport/location/geo9219,73110,2026-11-26
+Roofer,449A,Ontario,22,30,43,CAD/hour,2026-11-18,2024–2025,https://www.jobbank.gc.ca/wagereport/location/on?wbdisable=false,73110,2026-11-26
+Ironworker,420A,Toronto region,36.26,47.13,50.84,CAD/hour,2026-11-18,2024–2025,https://www.jobbank.gc.ca/wagereport/location/geo9219,72105,2026-11-26
+Ironworker,420A,Ontario,34.7,47,51.81,CAD/hour,2026-11-18,2024–2025,https://www.jobbank.gc.ca/wagereport/location/on?wbdisable=false,72105,2026-11-26
+Construction craft worker,450A,Toronto region,19,29,45,CAD/hour,2026-11-18,2024–2025,https://www.jobbank.gc.ca/wagereport/location/geo9219,75110,2026-11-26
+Construction craft worker,450A,Ontario,19,27,42,CAD/hour,2026-11-18,2024–2025,https://www.jobbank.gc.ca/wagereport/location/on?wbdisable=false,75110,2026-11-26
+Brick and stone mason,401A,Toronto region,28,48,53.28,CAD/hour,2026-11-18,2024–2025,https://www.jobbank.gc.ca/wagereport/location/22437,72320,2026-11-26
+Brick and stone mason,401A,Ontario,26,40.76,53,CAD/hour,2026-11-18,2024–2025,https://www.jobbank.gc.ca/wagereport/location/on?wbdisable=false,72320,2026-11-26
+Construction millwright,426A,Toronto region,23,38,50.98,CAD/hour,2026-11-18,2024–2025,https://www.jobbank.gc.ca/wagereport/location/22437,72400,2026-11-26
+Construction millwright,426A,Ontario,24.23,38.46,52,CAD/hour,2026-11-18,2024–2025,https://www.jobbank.gc.ca/wagereport/location/on?wbdisable=false,72400,2026-11-26

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://designsingh.github.io/tradepath/sitemap.xml
