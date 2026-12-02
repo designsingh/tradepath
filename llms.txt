@@ -47,6 +47,8 @@ Tradepath helps Ontario construction workers find training, understand requireme
 - `/tradepath/guides/worker-awareness/` — Free worker health and safety awareness training
 - `/tradepath/guides/working-at-heights/` — Working at Heights training requirements and CPO-approved providers
 - `/tradepath/guides/working-at-heights/refresher/` — Working at Heights refresher training (3-year renewal requirements)
+- `/tradepath/guides/working-at-heights/online/` — Can you take Working at Heights online in Ontario (not 100% online; practical module must be in person)
+- `/tradepath/guides/working-at-heights/cost/` — How much does Working at Heights cost in Ontario (sourced provider prices)
 - `/tradepath/guides/working-at-heights/providers/` — Find CPO-approved Working at Heights providers by city
 - `/tradepath/guides/working-at-heights/toronto/` — Toronto Working at Heights training providers
 - `/tradepath/guides/working-at-heights/ottawa/` — Ottawa Working at Heights training providers  
