@@ -73,6 +73,7 @@ All research is source-linked with verification dates:
 
 - **Training approval:** Working at Heights and JHSC require verified Ontario approval; always check the official registry
 - **Affiliate disclosure:** Tradepath earns commissions from training providers; see `/tradepath/disclosure/`
+- **About and contact:** who runs Tradepath, how courses are chosen and prices checked: `/tradepath/about/`; feedback: `/tradepath/contact/`
 - **Not a regulator:** Independent resource, not government or Skilled Trades Ontario
 - **Regional specificity:** All content applies to Ontario, Canada only
 - **Verification responsibility:** Users must confirm current requirements with regulators and employers
