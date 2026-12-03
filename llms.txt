@@ -22,7 +22,7 @@ Tradepath helps Ontario construction workers find training, understand requireme
 
 - `/tradepath/training/` — Compare 94 published safety training courses (Working at Heights, WHMIS, First Aid, Confined Space, Equipment)
 - `/tradepath/guides/working-at-heights/` — Do I need Working at Heights training? Explains Ontario requirements
-- `/tradepath/guides/whmis/` — WHMIS training requirements for Ontario workers
+- `/tradepath/guides/whmis/` — What WHMIS training do I need in Ontario (employer instruction under O. Reg. 860)
 - `/tradepath/training/toronto/` — Toronto-area training options
 - `/tradepath/training/online/` — Online safety training courses
 
@@ -44,6 +44,7 @@ Tradepath helps Ontario construction workers find training, understand requireme
 - `/tradepath/guides/construction-safety-training-ontario/` — What safety training do you need to start a construction job in Ontario (checklist of all four mandatory courses)
 - `/tradepath/guides/first-aid/` — First aid certification for Ontario construction workers
 - `/tradepath/guides/whmis-training/` — Compare online WHMIS training courses
+- `/tradepath/guides/whmis-training/cost-renewal/` — How much WHMIS costs in Ontario and whether it expires (sourced provider prices, OHSA s. 42 and O. Reg. 860)
 - `/tradepath/guides/worker-awareness/` — Free worker health and safety awareness training
 - `/tradepath/guides/working-at-heights/` — Working at Heights training requirements and CPO-approved providers
 - `/tradepath/guides/working-at-heights/refresher/` — Working at Heights refresher training (3-year renewal requirements)

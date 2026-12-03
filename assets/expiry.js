@@ -111,9 +111,9 @@
       '<div class="xp-status ' + (left < 0 ? 'xp-warn' : 'xp-ok') + '">No fixed expiry</div>' +
       '<p class="xp-label">Next annual review due around</p>' +
       '<p class="xp-big">' + fmt(next) + '</p>' +
-      '<p>WHMIS training has no set expiry date in Ontario, but your employer must review workers’ WHMIS education at least once a year, or sooner if products or hazard information change.' +
+      '<p>Ontario Regulation 860 and section 42 of the Occupational Health and Safety Act do not set an expiry date for WHMIS training. Section 42 (3) requires your employer to review the training and your familiarity with it at least annually, and more often if there is a change in circumstances that may affect a worker’s health or safety.' +
       (left < 0 ? ' A year has passed, so ask your employer whether a review or refresher is due.' : '') + '</p>' +
-      '<div class="xp-actions"><a class="btn lime" href="' + compareUrl(t.category) + '">Compare WHMIS courses</a></div>';
+      '<div class="xp-actions"><a class="btn lime" href="' + compareUrl(t.category) + '">Compare WHMIS courses</a><a class="btn out" href="/tradepath/guides/whmis-training/cost-renewal/">WHMIS cost and renewal</a></div>';
   }
 
   function downloadIcs(t, exp, when) {
