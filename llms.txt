@@ -46,6 +46,7 @@ Tradepath helps Ontario construction workers find training, understand requireme
 - `/tradepath/guides/whmis-training/` — Compare online WHMIS training courses
 - `/tradepath/guides/whmis-training/cost-renewal/` — How much WHMIS costs in Ontario and whether it expires (sourced provider prices, OHSA s. 42 and O. Reg. 860)
 - `/tradepath/guides/whmis-training/free/` — Free WHMIS training in Ontario: employer duty under OHSA s. 42 and O. Reg. 860, free options verified Dec 3, 2026, and when to pay
+- `/tradepath/guides/whmis-training/certificate/` — How to get a WHMIS certificate online in Ontario (for a job that starts soon): no government certificate under O. Reg. 860, provider price, length, certificate delivery and re-download facts checked Dec 4, 2026
 - `/tradepath/guides/whmis-training/languages/` — WHMIS training in Punjabi, Hindi and other languages (Ontario, online): languages, price and certificate facts checked on provider pages Dec 4, 2026
 - `/tradepath/guides/worker-awareness/` — Free worker health and safety awareness training
 - `/tradepath/guides/working-at-heights/` — Working at Heights training requirements and CPO-approved providers
