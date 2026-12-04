@@ -65,3 +65,22 @@ body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-se
 .logo i svg,.ico svg,.mobile-nav svg{display:block;flex:none}.logo i svg{width:21px;height:21px;stroke-width:2.2}.mobile-nav b svg{width:21px;height:21px}.strip .ico svg{width:21px;height:21px}
 .profile-header{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:30px;margin:22px 0 30px;overflow:hidden;border-radius:16px;background:#eaf0e5;padding:24px 24px 24px 35px}.profile-header .pagehead{padding:20px 0}.profile-header img{max-height:320px;width:100%;height:100%;object-fit:cover;object-position:50% 40%;border-radius:10px}.profile-header h1{font-size:clamp(38px,4.7vw,62px)}.profile-header p{font-size:16px}
 @media(max-width:620px){.profile-header{grid-template-columns:1fr;padding:20px;gap:15px;margin-top:15px;margin-bottom:20px;border-radius:13px}.profile-header .pagehead{padding:0}.profile-header h1{font-size:38px}.profile-header img{height:205px}.strip .ico svg{width:18px;height:18px}}
+
+/* Homepage course buttons: WHMIS strip + quiz result cards */
+.hp-strip{margin:18px 0 0;display:flex;align-items:center;justify-content:space-between;gap:14px 20px;flex-wrap:wrap;padding:16px 20px;border:1px solid var(--line);border-left:5px solid #61916d;background:#fff;border-radius:12px}
+.hp-strip-copy{flex:1 1 380px;min-width:0}
+.hp-strip-copy strong{display:block;font-size:18px}
+.hp-strip-copy small{display:block;margin-top:4px;font-size:13px;color:var(--muted)}
+.hp-strip-actions{display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap}
+.hp-strip-link{text-decoration:underline;font-weight:700;font-size:14px}
+.hp-strip .btn,.qr-card .btn{white-space:normal;text-align:center}
+.qr-card{border:1px solid #ddd;border-radius:8px;padding:16px;margin-top:16px;background:#fff}
+.qr-card h4{margin:0 0 10px;font-size:16px}
+.qr-prov{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.qr-prov.qr-one{grid-template-columns:1fr}
+.qr-prov>div{border:1px solid var(--line);border-radius:6px;padding:12px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.qr-prov .btn{margin-top:auto;align-self:flex-start}
+.qr-facts{font-size:13px;color:var(--muted)}
+.qr-src{margin:10px 0 0;font-size:12px;color:var(--muted)}
+.qr-src a{text-decoration:underline}
+@media(max-width:620px){.hp-strip{padding:14px 16px}.hp-strip-copy{flex-basis:100%}.hp-strip-actions{width:100%}.hp-strip-actions .btn,.qr-prov .btn{width:100%;align-self:stretch}.qr-prov{grid-template-columns:1fr}.qr-card{padding:12px}.qr-prov>div{padding:10px}}
