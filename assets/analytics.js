@@ -84,7 +84,7 @@
   });
 
   // Track guide views (pages under /guides/)
-  if (window.location.pathname.startsWith('/tradepath/guides/') && window.location.pathname !== '/tradepath/guides/') {
+  if (window.location.pathname.startsWith('/guides/') && window.location.pathname !== '/guides/') {
     const guideName = document.querySelector('h1')?.textContent?.trim() || 'Unknown Guide';
     gtag('event', 'guide_view', {
       'guide_name': guideName,
@@ -104,7 +104,7 @@
   });
 
   // Track when users navigate to the wallet page
-  if (window.location.pathname === '/tradepath/wallet/' || window.location.pathname === '/tradepath/wallet/index.html') {
+  if (window.location.pathname === '/wallet/' || window.location.pathname === '/wallet/index.html') {
     gtag('event', 'wallet_visit', {
       'page': window.location.pathname
     });
@@ -128,7 +128,7 @@
     notice.style.cssText = 'margin: 20px 0; border-left: 4px solid #d9f176;';
     notice.innerHTML = `
       <strong>Affiliate Disclosure:</strong> Some links on this page may earn TradePath a commission if you make a purchase, at no extra cost to you. 
-      <a href="/tradepath/disclosure/" style="text-decoration: underline;">Learn more</a>
+      <a href="/disclosure/" style="text-decoration: underline;">Learn more</a>
     `;
 
     // Insert after first section or main content header

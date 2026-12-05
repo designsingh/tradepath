@@ -4,7 +4,7 @@
   if (!list) return;
 
   var KEY = 'tradepath-creds-v1';
-  var SITE = 'https://designsingh.github.io/tradepath';
+  var SITE = 'https://tradepaths.ca';
   var PRESETS = {
     wah: { name: 'Working at Heights', years: 3 },
     firstaid: { name: 'First aid', years: 3 },
@@ -65,7 +65,7 @@
         : '<span class="wp-tag wp-ok">' + left + ' days left</span>';
       box.innerHTML = status +
         (left >= 0 ? '<button type="button" class="link wp-ics">Add to calendar</button>' : '') +
-        (cat ? '<a class="link" href="/tradepath/training/?category=' + encodeURIComponent(cat) + '">Compare ' + (left < 0 ? 'courses' : 'refresher prices') + '</a>' : '');
+        (cat ? '<a class="link" href="/training/?category=' + encodeURIComponent(cat) + '">Compare ' + (left < 0 ? 'courses' : 'refresher prices') + '</a>' : '');
       btn.parentNode.insertBefore(box, btn);
       var ics = box.querySelector('.wp-ics');
       if (ics) ics.addEventListener('click', function () { downloadIcs(c.name || 'Credential', exp, cat); });
@@ -76,7 +76,7 @@
 
   function downloadIcs(name, exp, cat) {
     var now = today();
-    var url = cat ? SITE + '/tradepath/training/?category=' + encodeURIComponent(cat) : SITE + '/tradepath/tools/ticket-expiry/';
+    var url = cat ? SITE + '/training/?category=' + encodeURIComponent(cat) : SITE + '/tools/ticket-expiry/';
     var esc = function (s) { return String(s).replace(/\\/g, '\\\\').replace(/[,;]/g, function (m) { return '\\' + m; }).replace(/\r?\n/g, ' '); };
     var d = function (x) { return iso(x).replace(/-/g, ''); };
     var stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');

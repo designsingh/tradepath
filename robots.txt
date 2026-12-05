@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://designsingh.github.io/tradepath/sitemap.xml
+Sitemap: https://tradepaths.ca/sitemap.xml

@@ -20,49 +20,49 @@ Tradepath helps Ontario construction workers find training, understand requireme
 
 ### Training & Safety
 
-- `/tradepath/training/` — Compare 94 published safety training courses (Working at Heights, WHMIS, First Aid, Confined Space, Equipment)
-- `/tradepath/guides/working-at-heights/` — Do I need Working at Heights training? Explains Ontario requirements
-- `/tradepath/guides/whmis/` — What WHMIS training do I need in Ontario (employer instruction under O. Reg. 860)
-- `/tradepath/training/toronto/` — Toronto-area training options
-- `/tradepath/training/online/` — Online safety training courses
+- `/training/` — Compare 94 published safety training courses (Working at Heights, WHMIS, First Aid, Confined Space, Equipment)
+- `/guides/working-at-heights/` — Do I need Working at Heights training? Explains Ontario requirements
+- `/guides/whmis/` — What WHMIS training do I need in Ontario (employer instruction under O. Reg. 860)
+- `/training/toronto/` — Toronto-area training options
+- `/training/online/` — Online safety training courses
 
 ### Trades & Careers
 
-- `/tradepath/trades/` — Explore 144 Ontario skilled trades with apprenticeship details
-- `/tradepath/trades/electrician/ontario/` — Electrician (309A) career profile, wages and pathway
-- `/tradepath/trades/plumber/ontario/` — Plumber (306A) career details
-- `/tradepath/trades/carpenter/ontario/` — General Carpenter (403A) information
-- `/tradepath/trades/directory/` — Full trades directory
+- `/trades/` — Explore 144 Ontario skilled trades with apprenticeship details
+- `/trades/electrician/ontario/` — Electrician (309A) career profile, wages and pathway
+- `/trades/plumber/ontario/` — Plumber (306A) career details
+- `/trades/carpenter/ontario/` — General Carpenter (403A) information
+- `/trades/directory/` — Full trades directory
 
 ### Apprenticeships & Guides
 
-- `/tradepath/guides/apprenticeship/` — How to start an apprenticeship in Ontario
-- `/tradepath/guides/newcomer/` — Using trade experience from outside Ontario (Trade Equivalency Assessment)
-- `/tradepath/guides/financial-support/` — Grants and financial support for apprentices
-- `/tradepath/guides/compulsory-trades/` — Compulsory vs. non-compulsory trades explained
-- `/tradepath/guides/red-seal/` — Red Seal endorsement requirements
-- `/tradepath/guides/construction-safety-training-ontario/` — What safety training do you need to start a construction job in Ontario (checklist of all four mandatory courses)
-- `/tradepath/guides/first-aid/` — First aid certification for Ontario construction workers
-- `/tradepath/guides/whmis-training/` — Compare online WHMIS training courses
-- `/tradepath/guides/whmis-training/cost-renewal/` — How much WHMIS costs in Ontario and whether it expires (sourced provider prices, OHSA s. 42 and O. Reg. 860)
-- `/tradepath/guides/whmis-training/free/` — Free WHMIS training in Ontario: employer duty under OHSA s. 42 and O. Reg. 860, free options verified Dec 3, 2026, and when to pay
-- `/tradepath/guides/whmis-training/certificate/` — How to get a WHMIS certificate online in Ontario (for a job that starts soon): no government certificate under O. Reg. 860, provider price, length, certificate delivery and re-download facts checked Dec 4, 2026
-- `/tradepath/guides/whmis-training/languages/` — WHMIS training in Punjabi, Hindi and other languages (Ontario, online): languages, price and certificate facts checked on provider pages Dec 4, 2026
-- `/tradepath/guides/worker-awareness/` — Free worker health and safety awareness training
-- `/tradepath/guides/working-at-heights/` — Working at Heights training requirements and CPO-approved providers
-- `/tradepath/guides/working-at-heights/refresher/` — Working at Heights refresher training (3-year renewal requirements)
-- `/tradepath/guides/working-at-heights/online/` — Can you take Working at Heights online in Ontario (not 100% online; practical module must be in person)
-- `/tradepath/guides/working-at-heights/cost/` — How much does Working at Heights cost in Ontario (sourced provider prices)
-- `/tradepath/guides/working-at-heights/providers/` — Find CPO-approved Working at Heights providers by city
-- `/tradepath/guides/working-at-heights/toronto/` — Toronto Working at Heights training providers
-- `/tradepath/guides/working-at-heights/ottawa/` — Ottawa Working at Heights training providers  
-- `/tradepath/guides/working-at-heights/hamilton/` — Hamilton Working at Heights training providers
+- `/guides/apprenticeship/` — How to start an apprenticeship in Ontario
+- `/guides/newcomer/` — Using trade experience from outside Ontario (Trade Equivalency Assessment)
+- `/guides/financial-support/` — Grants and financial support for apprentices
+- `/guides/compulsory-trades/` — Compulsory vs. non-compulsory trades explained
+- `/guides/red-seal/` — Red Seal endorsement requirements
+- `/guides/construction-safety-training-ontario/` — What safety training do you need to start a construction job in Ontario (checklist of all four mandatory courses)
+- `/guides/first-aid/` — First aid certification for Ontario construction workers
+- `/guides/whmis-training/` — Compare online WHMIS training courses
+- `/guides/whmis-training/cost-renewal/` — How much WHMIS costs in Ontario and whether it expires (sourced provider prices, OHSA s. 42 and O. Reg. 860)
+- `/guides/whmis-training/free/` — Free WHMIS training in Ontario: employer duty under OHSA s. 42 and O. Reg. 860, free options verified Dec 3, 2026, and when to pay
+- `/guides/whmis-training/certificate/` — How to get a WHMIS certificate online in Ontario (for a job that starts soon): no government certificate under O. Reg. 860, provider price, length, certificate delivery and re-download facts checked Dec 4, 2026
+- `/guides/whmis-training/languages/` — WHMIS training in Punjabi, Hindi and other languages (Ontario, online): languages, price and certificate facts checked on provider pages Dec 4, 2026
+- `/guides/worker-awareness/` — Free worker health and safety awareness training
+- `/guides/working-at-heights/` — Working at Heights training requirements and CPO-approved providers
+- `/guides/working-at-heights/refresher/` — Working at Heights refresher training (3-year renewal requirements)
+- `/guides/working-at-heights/online/` — Can you take Working at Heights online in Ontario (not 100% online; practical module must be in person)
+- `/guides/working-at-heights/cost/` — How much does Working at Heights cost in Ontario (sourced provider prices)
+- `/guides/working-at-heights/providers/` — Find CPO-approved Working at Heights providers by city
+- `/guides/working-at-heights/toronto/` — Toronto Working at Heights training providers
+- `/guides/working-at-heights/ottawa/` — Ottawa Working at Heights training providers  
+- `/guides/working-at-heights/hamilton/` — Hamilton Working at Heights training providers
 
 ### Wages
 
-- `/tradepath/salaries/electrician/toronto/` — Toronto electrician wages (2024–2025 data)
-- `/tradepath/salaries/plumber/ontario/` — Ontario plumber wage ranges
-- `/tradepath/salaries/` — Compare occupational wages across trades
+- `/salaries/electrician/toronto/` — Toronto electrician wages (2024–2025 data)
+- `/salaries/plumber/ontario/` — Ontario plumber wage ranges
+- `/salaries/` — Compare occupational wages across trades
 
 ## Data Sources
 
@@ -74,8 +74,8 @@ All research is source-linked with verification dates:
 ## Important Notes
 
 - **Training approval:** Working at Heights and JHSC require verified Ontario approval; always check the official registry
-- **Affiliate disclosure:** Tradepath earns commissions from training providers; see `/tradepath/disclosure/`
-- **About and contact:** who runs Tradepath, how courses are chosen and prices checked: `/tradepath/about/`; feedback: `/tradepath/contact/`
+- **Affiliate disclosure:** Tradepath earns commissions from training providers; see `/disclosure/`
+- **About and contact:** who runs Tradepath, how courses are chosen and prices checked: `/about/`; feedback: `/contact/`
 - **Not a regulator:** Independent resource, not government or Skilled Trades Ontario
 - **Regional specificity:** All content applies to Ontario, Canada only
 - **Verification responsibility:** Users must confirm current requirements with regulators and employers
@@ -86,9 +86,9 @@ Most pages display "Researched 2026-11-26" or similar dates. Data is snapshot-ba
 
 ## Tools
 
-- `/tradepath/tools/ticket-expiry/` — Calculate when safety certificates expire (Working at Heights 3-year validity)
-- `/tradepath/pathway/` — Career pathway planner
-- `/tradepath/wallet/` — Personal credential tracker
+- `/tools/ticket-expiry/` — Calculate when safety certificates expire (Working at Heights 3-year validity)
+- `/pathway/` — Career pathway planner
+- `/wallet/` — Personal credential tracker
 
 ## Contact
 

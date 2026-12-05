@@ -3,7 +3,7 @@
   var form = document.getElementById('expiry-form');
   if (!form) return;
 
-  var SITE = 'https://designsingh.github.io/tradepath';
+  var SITE = 'https://tradepaths.ca';
   var BOOK_AHEAD_DAYS = 60;   // suggested lead time to book a class
   var DUE_SOON_DAYS = 90;     // when to flag "expiring soon"
 
@@ -49,7 +49,7 @@
   function iso(d) { var m = d.getMonth() + 1, day = d.getDate(); return d.getFullYear() + '-' + (m < 10 ? '0' : '') + m + '-' + (day < 10 ? '0' : '') + day; }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function plural(n, w) { return n + ' ' + w + (n === 1 ? '' : 's'); }
-  function compareUrl(cat) { return '/tradepath/training/?category=' + encodeURIComponent(cat); }
+  function compareUrl(cat) { return '/training/?category=' + encodeURIComponent(cat); }
 
   function updateLabel() { label.textContent = TICKETS[select.value].dateLabel; }
   var placeholder = out.innerHTML;
@@ -113,7 +113,7 @@
       '<p class="xp-big">' + fmt(next) + '</p>' +
       '<p>Ontario Regulation 860 and section 42 of the Occupational Health and Safety Act do not set an expiry date for WHMIS training. Section 42 (3) requires your employer to review the training and your familiarity with it at least annually, and more often if there is a change in circumstances that may affect a worker’s health or safety.' +
       (left < 0 ? ' A year has passed, so ask your employer whether a review or refresher is due.' : '') + '</p>' +
-      '<div class="xp-actions"><a class="btn lime" href="' + compareUrl(t.category) + '">Compare WHMIS courses</a><a class="btn out" href="/tradepath/guides/whmis-training/cost-renewal/">WHMIS cost and renewal</a></div>';
+      '<div class="xp-actions"><a class="btn lime" href="' + compareUrl(t.category) + '">Compare WHMIS courses</a><a class="btn out" href="/guides/whmis-training/cost-renewal/">WHMIS cost and renewal</a></div>';
   }
 
   function downloadIcs(t, exp, when) {
@@ -148,7 +148,7 @@
       if (!Array.isArray(list)) list = [];
       if (!list.some(function (c) { return c.name === name && c.expiry === expiry; })) list.push({ name: name, expiry: expiry });
       localStorage.setItem(key, JSON.stringify(list));
-      btn.outerHTML = '<a class="btn out" href="/tradepath/wallet/">Saved ✓ View My credentials</a>';
+      btn.outerHTML = '<a class="btn out" href="/wallet/">Saved ✓ View My credentials</a>';
     } catch (err) {
       btn.textContent = 'Could not save in this browser';
       btn.disabled = true;
